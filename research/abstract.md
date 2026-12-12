@@ -1,0 +1,9 @@
+Urban flooding and waterlogging are recurring challenges in densely populated cities such as Mumbai. Heavy rainfall, low-lying terrain, drainage limitations, and changing urban land-use patterns can contribute to localized waterlogging, affecting transportation, public safety, and daily activities.
+
+This project proposes Mumbai FloodSense AI, a geospatial machine learning framework designed to assess and map urban waterlogging risk across Mumbai. The proposed system integrates historical rainfall observations, satellite-based precipitation data, digital elevation models, geographical features, road networks, and verified historical waterlogging records.
+
+Geospatial processing and feature engineering will be used to identify relationships between environmental conditions and reported waterlogging events. Multiple machine learning algorithms, including Decision Tree, Random Forest, and XGBoost, will be experimentally evaluated. Explainable Artificial Intelligence techniques, particularly SHAP, will be incorporated to interpret model predictions and identify influential environmental factors.
+
+The resulting system will provide an interactive geographical risk visualization platform, enabling users to explore potential waterlogging hotspots and understand the factors contributing to predicted risk. Model performance will be evaluated using appropriate classification metrics and spatial-temporal validation strategies.
+
+The research aims to investigate the feasibility of integrating geospatial analytics and machine learning to support urban flood-risk assessment and data-driven smart-city planning in Mumbai.
